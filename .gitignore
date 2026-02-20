@@ -1,0 +1,52 @@
+# 1. Віртуальні середовища Python
+venv/
+env/
+.env/
+.venv/
+
+# 2. Кеш Python та скомпільовані файли
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Ваги моделей та чекпоінти (КРИТИЧНО ВАЖЛИВО НЕ ПУШИТИ)
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.onnx
+*.weights
+models/
+
+# 4. Датасети та дані
+data/
+datasets/
+pics/
+*.csv
+*.json
+*.images
+*.jpg
+*.jpeg
+*.png
+
+!public/**/*.jpg
+!public/**/*.jpeg
+!public/**/*.png
+
+# 5. Логи навчання (TensorBoard, Weights & Biases)
+runs/
+logs/
+wandb/
+*.log
+
+# 6. Jupyter Notebook кеш
+.ipynb_checkpoints/
+
+# 7. Налаштування редакторів коду ( VS Code)
+.idea/
+.vscode/
+*.swp
+
+# 8. Системні файли macOS/Windows
+.DS_Store
+Thumbs.db
