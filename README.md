@@ -3,7 +3,7 @@
 </p>
 
 # ShoTam? 
-**ShoTam** is a calorie estimation system built on top of food classifier neural network that was trained on food-101 dataset (extended by 5 ukrainian dishes).
+**ShoTam** is a calorie estimation system built on top of food classifier neural network that was trained on food-101 dataset (extended by 6 ukrainian dishes).
 
 # Tech Stack
 Deep learning: Python, PyTorch\
